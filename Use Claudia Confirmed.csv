@@ -1,0 +1,100 @@
+Field API Name,Claudia Decision,Criticality / Classification,Claudia's Exact Reasoning & Comments (Ready to Paste),Action for Johnny's File
+Id,Include,Critical,Confirmed Include per Claudia — primary Salesforce User ID needed for all joins.,Already Kept
+Username,Include (Nice to have),Non-Critical (Nice to have),"Non-critical for report display, but Claudia confirmed nice to bring into Silver.",Update Users Row 7 -> Include
+LastName,Include,Critical,Confirmed Include per Claudia — core user name field.,Already Kept
+FirstName,Include,Critical,Confirmed Include per Claudia — core user name field.,Already Kept
+Name,Include,Critical,Confirmed Include per Claudia — full user display name.,Already Kept
+CompanyName,Exclude,Non-Critical,"Confirmed Exclude per Claudia — static company value, not needed.",Update Users Row 8 -> Exclude
+Division,Include (Nice to have),Non-Critical (Nice to have),"Non-critical, but Claudia confirmed nice to bring into Silver.",Update Users Row 9 -> Include
+Department,Include (Nice to have),Non-Critical (Nice to have),"Non-critical, but Claudia confirmed nice to bring into Silver.",Update Users Row 10 -> Include
+Title,Include (Nice to have),Non-Critical (Nice to have),"Non-critical, but Claudia confirmed nice to bring into Silver.",Update Users Row 11 -> Include
+"Street, City, PostalCode, Latitude, Longitude, GeocodeAccuracy, Address",Exclude,Non-Critical,Confirmed Exclude per Claudia — do not bring street/city/zip/GPS address fields into Silver.,"Update Users Rows 37-38, 40, 42-44 -> Exclude"
+State,Include (Nice to have),Non-Critical (Nice to have),Claudia confirmed exception among address fields: nice to bring State into Silver.,Update Users Row 39 -> Include
+Country,Include (Nice to have),Non-Critical (Nice to have),Claudia confirmed exception among address fields: nice to bring Country into Silver.,Update Users Row 41 -> Include
+Email,Include,Critical,Confirmed Include per Claudia — core user email for reporting and Roster RLS joins.,Already Kept
+"EmailPreferencesAutoBcc, AutoBccStayInTouch, StayInTouchReminder",Exclude,Non-Critical,Confirmed Exclude per Claudia — email preference settings not needed.,No action (Excluded)
+"SenderEmail, SenderName, Signature, StayInTouchSubject/Signature/Note",Exclude,Non-Critical,Confirmed Exclude per Claudia — email template/signature settings not needed.,No action (Excluded)
+Phone,Include,Nice to have,Confirmed Include per Claudia (exception among phone fields).,Update Users Row 45 -> Include
+Fax,Exclude,Non-Critical,Confirmed Exclude per Claudia.,Update Users Row 46 -> Exclude
+MobilePhone,Exclude,Non-Critical,Confirmed Exclude per Claudia.,Update Users Row 47 -> Exclude
+Alias,Include (Just in case),Non-Critical (Nice to have),Claudia confirmed: bring in Alias just in case.,No action / Optional
+"CommunityNickname, BadgeText",Exclude,Non-Critical,Confirmed Exclude per Claudia.,No action (Excluded)
+IsActive,Include,Critical,Confirmed Include per Claudia — essential active user flag.,Update Users Row 12 -> Include
+TimeZoneSidKey,Include,Nice to have,Confirmed Include per Claudia — bring in time zone field.,No action / Optional
+UserRoleId,Include (Just in case),Nice to have,Claudia confirmed: bring in UserRoleId just in case.,Update Users Row 13 -> Include
+LocaleSidKey,Include,Nice to have,Confirmed Include per Claudia — captures user locale/language.,No action / Optional
+"ReceivesInfoEmails, ReceivesAdminInfoEmails, EmailEncodingKey, UserType, StartDay, EndDay",Exclude,Non-Critical,Confirmed Exclude per Claudia — system/UI settings not needed.,Update Users Row 15 -> Exclude
+ProfileId,Exclude,Non-Critical,Confirmed Exclude per Claudia — not needed since Profile_Name_vod__c is included.,Update Users Row 14 -> Exclude
+LanguageLocaleKey,Include (Just in case),Nice to have,Claudia confirmed: bring in LanguageLocaleKey just in case.,No action / Optional
+EmployeeNumber,Exclude,Non-Critical,Confirmed Exclude per Claudia — Madrigal does not use employee number.,Update Users Row 16 -> Exclude
+DelegatedApproverId,Exclude,Non-Critical,Confirmed Exclude per Claudia.,Update Users Row 17 -> Exclude
+ManagerId,Include (Just in case),Nice to have,Claudia confirmed: bring in ManagerId just in case.,Update Users Row 18 -> Include
+LastLoginDate,No — TBD (Check with Dan/Kevin),No — TBD,"Claudia flagged as 'No — TBD': unlikely needed for field analytics, confirm with Dan/Kevin if system login tracking is ever desired.",No action / Flag for Kevin
+"CreatedDate, CreatedById, LastModifiedDate, LastModifiedById, SystemModstamp",Exclude,Non-Critical,Confirmed Exclude per Claudia — audit timestamps not needed in Silver reporting.,Update Users Row 19 -> Exclude
+"PasswordExpirationDate, SuAccessExpirationDate, OfflineTrialExpirationDate, OfflinePdaTrialExpirationDate",Exclude,Non-Critical,Confirmed Exclude per Claudia.,No action (Excluded)
+All UserPermissions... & ForecastEnabled,Exclude,Non-Critical,Confirmed Exclude per Claudia — system permission flags not needed.,No action (Excluded)
+All UserPreferences... (85+ fields),Exclude,Non-Critical,Confirmed Exclude per Claudia — UI screen preferences are not reported on.,No action (Excluded)
+"HasUserVerifiedPhone, HasUserVerifiedEmail",Exclude,Non-Critical,Confirmed Exclude per Claudia.,No action (Excluded)
+ContactId,Exclude,Non-Critical,Confirmed Exclude per Claudia.,Update Users Row 20 -> Exclude
+AccountId,Exclude,Non-Critical,Confirmed Exclude per Claudia.,Update Users Row 21 -> Exclude
+"CallCenterId, Extension, FederationIdentifier, IndividualId",Exclude,Non-Critical,Confirmed Exclude per Claudia (IndividualId unknown/unused).,Update Users Rows 22-23 -> Exclude
+"AboutMe, FullPhotoUrl, SmallPhotoUrl, MediumPhotoUrl, BannerPhotoUrl, IsExtIndicatorVisible, OutOfOfficeMessage, DigestFrequency",Exclude,Non-Critical,Confirmed Exclude per Claudia — Chatter profile photos/digests not needed.,No action (Excluded)
+"LastViewedDate, LastReferencedDate",Exclude,Non-Critical,Confirmed Exclude per Claudia.,No action (Excluded)
+"Last_Mobile_Connect/Sync..., Force_Full_Refresh_vod__c, Available_vod__c, Facetime...",No — TBD (Confirm with Kevin),No — TBD,Claudia marked 'No — TBD': mobile sync/device diagnostics unlikely needed for BI; confirm with Kevin.,No action (Excluded)
+Product_Expertise_vod__c,Exclude,Non-Critical,Confirmed Exclude per Claudia.,Update Users Row 24 -> Exclude
+Last_iPad_Connect_Version/Connect/Sync/iOS_Version_vod__c,No — TBD (Confirm with Kevin),No — TBD,Claudia marked 'No — TBD': iPad sync/OS fields unlikely needed; confirm with Kevin.,No action (Excluded)
+Primary_Territory_vod__c,Exclude,Non-Critical,Confirmed Exclude per Claudia — Madrigal does not use Primary_Territory_vod__c on User.,Update Users Row 25 -> Exclude
+"Analytics_Admin_vod__c, Content_Admin_vod__c, Approved_Email_Admin_vod__c, Upload_VTrans_vod__c, Network_Admin_vod__c, Clear_Client_Sync_Errors_vod__c, Consent_Admin_vod__c",Exclude,Non-Critical,Confirmed Exclude per Claudia — admin/technical flags not needed.,No action (Excluded)
+User_Identifier_vod__c,Exclude,Non-Critical,Confirmed Exclude per Claudia.,Update Users Row 26 -> Exclude
+Profile_Name_vod__c,Include (Just in case),Nice to have,Claudia confirmed: bring in Profile_Name_vod__c just in case (replaces ProfileId).,Update Users Row 27 -> Include
+Master_Align_Id_vod__c,Include (Add to Lake),Nice to have,Claudia confirmed: bring in Master_Align_Id_vod__c and work on getting it into Data Lake as it may be useful.,Update Users Row 28 -> Include
+Share_Team_vod__c,Exclude,Non-Critical,Confirmed Exclude per Claudia — Madrigal does not use Share_Team_vod__c.,Update Users Row 29 -> Exclude
+"Network_Additional_Countries_vod__c, Custom_Application_vod__c, Remote_Meeting_Start_From_CRM_Online_vod__c",Exclude,Non-Critical,Confirmed Exclude per Claudia.,No action (Excluded)
+Last_iPhone_Connect/Sync/iOS_Version_vod__c,No — TBD,No — TBD,Confirmed No — TBD per Claudia.,No action (Excluded)
+Country_Code_vod__c,Include,Nice to have,Confirmed Include per Claudia — bring in Veeva Country_Code_vod__c.,Update Users Row 30 -> Include
+User_Type_vod__c,Include,Nice to have,"Confirmed Include per Claudia ('Sure' — distinguishes Medical_vod, Sales_vod, Admin_vod).",Update Users Row 31 -> Include
+"Last_CRMDesktop_Mac/Windows..., Last_Android...",No — TBD (Confirm with Kevin),No — TBD,Claudia marked 'No — TBD': desktop/Android sync timestamps unlikely needed; confirm with Kevin.,No action (Excluded)
+MAD_AE_Formatted_Name__c,Exclude,Non-Critical,"Confirmed Exclude per Claudia — system helper field for Adverse Event email routing, not for analytics.",Update Users Row 32 -> Exclude
+MAD_Pharma_Email__c,Exclude,Non-Critical,Confirmed Exclude per Claudia — commercial-created field not visible/needed; native Email is used.,Update Users Row 33 -> Exclude
+"MS_Outlook_Last_Pull/Push..., Enable_MS_Outlook_Calendar_vod__c, Last_iPad/iPhone_Updates_Applied_vod__c, All et4ae5__... fields",Exclude,Non-Critical,Confirmed Exclude per Claudia — Outlook sync and Marketing Cloud (et4ae5) fields not needed.,No action (Excluded)
+X18_Digit_User_Id__c,Exclude,Non-Critical,Confirmed Exclude per Claudia — duplicate of standard 18-char Id when accessed via API.,Update Users Row 34 -> Exclude
+MAD_UserRole__c,Include,Critical,Confirmed Include per Claudia — critical Madrigal custom user role field.,Update Users Row 35 -> Include
+MAD_Madrigal_Test_User__c,Include,Critical,Confirmed Include per Claudia — critical flag to filter out test users.,Update Users Row 36 -> Include
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
+,,,,
