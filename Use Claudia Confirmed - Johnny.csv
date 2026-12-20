@@ -1,0 +1,100 @@
+Johnny Users Tab Row #,Column (Col A),Claudia Decision (Col G),Comments for Johnny's Sheet (Col H)
+7,Username,Include,"Claudia confirmed: non-critical for report display, nice to have in Silver."
+8,CompanyName,Exclude,Claudia confirmed Exclude — static company value not needed.
+9,Division,Include,"Claudia confirmed: non-critical, nice to have in Silver."
+10,Department,Include,"Claudia confirmed: non-critical, nice to have in Silver."
+11,Title,Include,"Claudia confirmed: non-critical, nice to have in Silver."
+12,IsActive,Include,Claudia confirmed Include — critical active user flag.
+13,UserRoleId,Include,Claudia confirmed Include (nice to have / just in case).
+14,ProfileId,Exclude,Claudia confirmed Exclude — redundant since Profile_Name_vod__c is included.
+15,UserType,Exclude,Claudia confirmed Exclude — technical Salesforce license type not needed.
+16,EmployeeNumber,Exclude,Claudia confirmed Exclude — Madrigal does not use employee number.
+17,DelegatedApproverId,Exclude,Claudia confirmed Exclude.
+18,ManagerId,Include,Claudia confirmed Include (just in case) as backup manager hierarchy.
+19,CreatedDate,Exclude,Claudia confirmed Exclude — system audit timestamp not needed in Silver.
+20,ContactId,Exclude,Claudia confirmed Exclude.
+21,AccountId,Exclude,Claudia confirmed Exclude.
+22,FederationIdentifier,Exclude,Claudia confirmed Exclude.
+23,IndividualId,Exclude,Claudia confirmed Exclude — unused privacy object lookup.
+24,Product_Expertise_vod__c,Exclude,Claudia confirmed Exclude.
+25,Primary_Territory_vod__c,Exclude,Claudia confirmed Exclude — Madrigal does not use Primary_Territory_vod__c on User.
+26,User_Identifier_vod__c,Exclude,Claudia confirmed Exclude.
+27,Profile_Name_vod__c,Include,Claudia confirmed Include (just in case) for readable profile name.
+28,Master_Align_Id_vod__c,Include,Claudia confirmed Include — work on getting into Data Lake as it may be useful.
+29,Share_Team_vod__c,Exclude,Claudia confirmed Exclude — Madrigal does not use Share_Team_vod__c.
+30,Country_Code_vod__c,Include,Claudia confirmed Include.
+31,User_Type_vod__c,Include,"Claudia confirmed Include (distinguishes Medical_vod, Sales_vod, Admin_vod)."
+32,MAD_AE_Formatted_Name__c,Exclude,"Claudia confirmed Exclude — system helper field for AE emails, not analytics."
+33,MAD_Pharma_Email__c,Exclude,Claudia confirmed Exclude — commercial-created field not needed; native Email is used.
+34,X18_Digit_User_Id__c,Exclude,Claudia confirmed Exclude — duplicate of standard 18-char Id via API.
+35,MAD_UserRole__c,Include,Claudia confirmed Include — critical Madrigal custom user role.
+36,MAD_Madrigal_Test_User__c,Include,Claudia confirmed Include — critical flag to filter out test users.
+37,Street,Exclude,Claudia confirmed Exclude — do not bring street address into Silver.
+38,City,Exclude,Claudia confirmed Exclude — do not bring city into Silver.
+39,State,Include,Claudia confirmed Include (nice to have exception among address fields).
+40,PostalCode,Exclude,Claudia confirmed Exclude — do not bring postal code into Silver.
+41,Country,Include,Claudia confirmed Include (nice to have exception among address fields).
+42,Latitude,Exclude,Claudia confirmed Exclude.
+43,Longitude,Exclude,Claudia confirmed Exclude.
+44,Address,Exclude,Claudia confirmed Exclude.
+45,Phone,Include,Claudia confirmed Include (nice to have exception among phone fields).
+46,Fax,Exclude,Claudia confirmed Exclude.
+47,MobilePhone,Exclude,Claudia confirmed Exclude.
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
