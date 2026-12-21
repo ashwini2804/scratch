@@ -1,0 +1,32 @@
+Medical Affairs Data Governance & Silver Layer Sync
+Meeting Prep & Decision Guide for Ashwini’s Sync with Dan DeStefano
+1. Quick Status Update for Dan (2-Minute Opening)
+•	Calls & Users Criticality Reviews Completed with Claudia: Completed line-by-line field criticality reviews for both Calls (t_call2_vod_c) and Users (t_user) with Claudia, and updated Johnny Nguyen’s Silver Layer review workbook ahead of Data Engineering’s build with Prateek Tyagi.
+•	Account & RecordType Alignment: Confirmed Account helper address fields are UI-only formula fields, updated MAD_Speaker__c / MAD_Speaker_Type__c scope to Both (Medical & Commercial), and confirmed RecordType requires only ID, Name/DeveloperName, and Object.
+•	Next Immediate Steps: Once today’s final confirmations are locked in, I will finalize the Observations (Medical_Insight_vod__c) criticality mapping and prep the approved Account definitions for bulk upload into Alation with Kevin.
+2. Five Specific Items Claudia Flagged for Dan’s Confirmation
+During our walkthrough, Claudia deferred the following five items to you for final business sign-off:
+#	Object & Field(s)	Claudia’s Input / Context	Exact Question to Ask Dan
+1	Calls — Address & Location
+(City_vod__c, State_vod__c, Zip_vod__c, Address_Line_1/2, Location_Text_vod__c)	Claudia noted Medical Affairs does not currently pull call-level address fields for analytics (relying on Account geography instead) and suggested confirming with you.	“Do you need any call-level address fields (such as City, State, or Zip) in the Silver layer, or are we good to exclude them and rely on Account address?”
+2	Calls — Free-Text Notes
+(Next_Call_Notes_vod__c & Parent_Call_Notes_vod__c)	Claudia noticed Next_Call_Notes_vod__c visible in the UI under your profile and asked to verify if MSLs populate it, given compliance risks with free text.	“Do MSLs actively enter data into Next_Call_Notes_vod__c on Medical Meeting Briefs, and should we keep free-text note fields excluded from Silver?”
+3	Calls — Engagement Metrics
+(Duration_vod__c & Detailed_Products_vod__c)	Claudia marked both as Non-Critical / Exclude during our field review, though Johnny had flagged them as 'Confirm include' in his sheet.	“Are you comfortable excluding Duration_vod__c and Detailed_Products_vod__c from the Silver Call table, or does leadership need duration or detailed product counts?”
+4	Calls — 2027 UI Cleanup
+(Next_Steps_vod__c)	Currently unpopulated in Medical records; Claudia flagged it as a candidate to remove from the Veeva screen during the 2027 cleanup.	“Confirming Next_Steps_vod__c can be excluded from Silver and added to your 2027 Veeva UI cleanup list?”
+5	Users — System Adoption
+(LastLoginDate)	Claudia marked LastLoginDate as 'No — TBD', noting it is unlikely to be used in field Power BI dashboards unless adoption tracking is needed.	“Do you foresee needing user login timestamps (LastLoginDate) in Power BI, or can we exclude it from the Silver User table?”
+3. Optional Quick Check-In (If Time Permits)
+While you have Dan on the call, you can also quickly confirm two remaining Account items from Johnny’s Decisions Needed tab:
+•	Obsolete Picklist Values (Expanded Reach HCP & Target): Confirming we can fold legacy 'Expanded Reach HCP' records into 'Non-TL' in Gold reports and treat obsolete 'Target' flags on MAD_CPL_Target__c as non-target.
+•	Undecided Account Fields (MAD_TLL_Target__c & MAD_CPL_Tier__c): Confirming both fields can be retired/excluded from Silver since neither is active in current reporting.
+4. Ready-to-Send Teams / Email Pre-Read for Dan
+Copy & Paste Message to Send Ahead of Today’s Call:
+Hi Dan — Looking forward to our sync today. I finished reviewing the Calls and Users criticality fields with Claudia so we can finalize Johnny’s Silver Layer workbook. In today’s call, I’d love your quick sign-off on 5 items Claudia flagged for your input:
+1. Call Address Fields (City, State, Zip, Location_Text): Confirming we can exclude these from Silver since analytics uses Account-level geography.
+2. Next_Call_Notes_vod__c: Confirming whether MSLs populate this in the UI and if free-text notes should stay excluded for compliance.
+3. Duration_vod__c & Detailed_Products_vod__c: Confirming both can be excluded from the Silver Call table.
+4. Next_Steps_vod__c: Confirming exclusion and adding to your 2027 UI cleanup list.
+5. LastLoginDate (User table): Confirming we don’t need system login timestamps in Power BI.
+
